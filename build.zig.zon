@@ -1,0 +1,19 @@
+.{
+    .name = .sxml,
+    .fingerprint = 0x967bd11f84c8ec16,
+    .minimum_zig_version = "0.15.1",
+
+    .version = "0.0.0",
+    .dependencies = .{
+        .sxml_upstream = .{
+            .url = "git+https://github.com/capmar/sxml#91176b4c62ef7c6342804e02fc440b2e82326469",
+            .hash = "N-V-__8AAKxuAAA279MVMfp8UknZp5HC3wmWSShvbRgitYy3",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "sxml.zig",
+        "sxml_bindings.zig",
+    },
+}
